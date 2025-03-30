@@ -1,0 +1,17 @@
+{
+  "name": "chaos-monkey-evm",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "test",
+    "start": "node index.js",
+    "prod": "node index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ethers": "^6.13.5",
+    "yaml": "^2.7.1"
+  }
+}

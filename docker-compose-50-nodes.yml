@@ -1,0 +1,352 @@
+version: "3.8"
+services:
+  monkey1:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey1
+    command: npm run prod
+  monkey2:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey2
+    command: npm run prod
+  monkey3:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey3
+    command: npm run prod
+  monkey4:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey4
+    command: npm run prod
+  monkey5:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey5
+    command: npm run prod
+  monkey6:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey6
+    command: npm run prod
+  monkey7:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey7
+    command: npm run prod
+  monkey8:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey8
+    command: npm run prod
+  monkey9:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey9
+    command: npm run prod
+  monkey10:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey10
+    command: npm run prod
+  monkey11:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey11
+    command: npm run prod
+  monkey12:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey12
+    command: npm run prod
+  monkey13:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey13
+    command: npm run prod
+  monkey14:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey14
+    command: npm run prod
+  monkey15:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey15
+    command: npm run prod
+  monkey16:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey16
+    command: npm run prod
+  monkey17:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey17
+    command: npm run prod
+  monkey18:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey18
+    command: npm run prod
+  monkey19:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey19
+    command: npm run prod
+  monkey20:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey20
+    command: npm run prod
+  monkey21:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey21
+    command: npm run prod
+  monkey22:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey22
+    command: npm run prod
+  monkey23:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey23
+    command: npm run prod
+  monkey24:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey24
+    command: npm run prod
+  monkey25:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey25
+    command: npm run prod
+  monkey26:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey26
+    command: npm run prod
+  monkey27:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey27
+    command: npm run prod
+  monkey28:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey28
+    command: npm run prod
+  monkey29:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey29
+    command: npm run prod
+  monkey30:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey30
+    command: npm run prod
+  monkey31:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey31
+    command: npm run prod
+  monkey32:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey32
+    command: npm run prod
+  monkey33:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey33
+    command: npm run prod
+  monkey34:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey34
+    command: npm run prod
+  monkey35:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey35
+    command: npm run prod
+  monkey36:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey36
+    command: npm run prod
+  monkey37:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey37
+    command: npm run prod
+  monkey38:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey38
+    command: npm run prod
+  monkey39:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey39
+    command: npm run prod
+  monkey40:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey40
+    command: npm run prod
+  monkey41:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey41
+    command: npm run prod
+  monkey42:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey42
+    command: npm run prod
+  monkey43:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey43
+    command: npm run prod
+  monkey44:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey44
+    command: npm run prod
+  monkey45:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey45
+    command: npm run prod
+  monkey46:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey46
+    command: npm run prod
+  monkey47:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey47
+    command: npm run prod
+  monkey48:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey48
+    command: npm run prod
+  monkey49:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey49
+    command: npm run prod
+  monkey50:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey50
+    command: npm run prod

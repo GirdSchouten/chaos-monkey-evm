@@ -1,0 +1,37 @@
+version: "3.8"
+services:
+  monkey1:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey1
+    command: npm run prod
+  monkey2:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey2
+    command: npm run prod
+  monkey3:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey3
+    command: npm run prod
+  monkey4:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey4
+    command: npm run prod
+  monkey5:
+    build:
+      context: ../
+      dockerfile: ./Dockerfile-local-repositories
+    image: docker-chaos-monkey
+    container_name: monkey5
+    command: npm run prod

@@ -1,0 +1,6 @@
+FROM node:18.16.0 AS final
+WORKDIR /app
+COPY . .
+RUN npm install
+RUN apt-get update
+ENTRYPOINT ["npm", "run", "prod"]
